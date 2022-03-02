@@ -36,6 +36,8 @@ Once you have imported the base repository, you'll likely want to add some metad
 
 The next step is to clone your new repository locally, so you can make a few file changes in git and commit them.
 
+Alternatively, it is also possible to make these changes in the editor of the GitHub UI.
+
 ## Change `LICENSE.md`
 
 The initial `LICENSE.md` is a standard BSD 3-Clause license that marks **Joe Eli McIlvain** as the copyright holder, since he is the creator and maintainer of most of the standard library repositories, which all use this repository as a base.
