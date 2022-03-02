@@ -30,6 +30,7 @@ Once you have imported the base repository, you'll likely want to add some metad
 - Add a short **"Description"** that describes what your library does.
 - In the **"Topics"** list, add the topics `savi` and `library` and any others that are appropriate (based on what your library does, what protocol it implements, etc).
   - The two topics `savi` and `library` will help Savi users more easily find your library, both in the GitHub UI, and in Savi-specific library discovery tools.
+- In the **"Include in home page"** section, you'll likely want to disable **Packages** and **Environments**, leaving only **Releases** (which will correspond to library package versions).
 
 # File Changes
 
