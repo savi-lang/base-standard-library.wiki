@@ -22,6 +22,15 @@ Note that you likely do **NOT** want to use the GitHub **"Fork"** button to "for
 
 Note also that this setup process does **NOT** use a GitHub "template repository", because that mechanism is intended for a one-time copy of files, rather than an ongoing upstream relationship that can pull in new changes over time.
 
+# Repository Description and Topics
+
+Once you have imported the base repository, you'll likely want to add some metadata in GitHub that can help users find and understand your library.
+
+- Click the "gear" icon next to the **"About"** section on the right side of the GitHub repository view.
+- Add a short **"Description"** that describes what your library does.
+- In the **"Topics"** list, add the topics `savi` and `library` and any others that are appropriate (based on what your library does, what protocol it implements, etc).
+  - The two topics `savi` and `library` will help Savi users more easily find your library, both in the GitHub UI, and in Savi-specific library discovery tools.
+
 # File Changes
 
 The next step is to clone your new repository locally, so you can make a few file changes in git and commit them.
