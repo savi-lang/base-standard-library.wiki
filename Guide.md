@@ -1,0 +1,33 @@
+So you want to create a library for the Savi language, and you want the GitHub repository for it to always have the latest CI automation affordances that the standard library repositories have?
+
+You've come to the right place!
+
+# Overview
+
+This wiki page will walk you through the steps of creating a new GitHub repository that uses this repository as an git upstream, allowing any changes to the CI automation held in this repository to trigger an automatic pull request into your own repository that you can approve and merge at your leisure.
+
+Note that you're free to make changes to the files in your own repository, and any conflicts in the incoming changes will need to be settled by git automatically or by you manually in the usual way. Some changes are expected/required (like setting up your own `README.md` and `LICENSE.md`), but overall this repository is structured in such a way as to keep the need for manual intervention to a minimum, so as to avoid merge conflicts in the normal case.
+
+Part of that is the reason why you're reading this guide in a GitHub Wiki page rather than in the `README.md` in the repo - so that this guide can be updated over time without causing continuous merge conflicts with the differing `README.md` text in all of the downstream repos.
+
+# Repository Creation
+
+TODO: Include instructions for "importing" the repository in GitHub to create a new repository using this one as the base.
+
+# File Changes
+
+## Change `LICENSE.md`
+
+The initial license is a standard BSD 3-Clause license that marks **Joe Eli McIlvain** as the copyright holder, since he is the creator and maintainer of most of the standard library repositories, which all use this repository as a base.
+
+You'll want to mark yourself as the copyright holder, and possibly switch to a different license text if you like.
+
+## Change `README.md`
+
+The initial `README.md` is a short description of this repository and a link to this wiki.
+
+You'll want to change it to reflect the name and description of your own project.
+
+# Secrets Setup
+
+TODO: Include instructions for adding secrets used by GitHub Actions.
