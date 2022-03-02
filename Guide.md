@@ -18,13 +18,13 @@ TODO: Include instructions for "importing" the repository in GitHub to create a 
 
 ## Change `LICENSE.md`
 
-The initial license is a standard BSD 3-Clause license that marks **Joe Eli McIlvain** as the copyright holder, since he is the creator and maintainer of most of the standard library repositories, which all use this repository as a base.
+The initial `LICENSE.md` is a standard BSD 3-Clause license that marks **Joe Eli McIlvain** as the copyright holder, since he is the creator and maintainer of most of the standard library repositories, which all use this repository as a base.
 
 You'll want to mark yourself as the copyright holder, and possibly switch to a different license text if you like.
 
 ## Change `README.md`
 
-The initial `README.md` is a short description of this repository and a link to this wiki.
+The initial `README.md` is a short description of this repository and a link to this guide.
 
 You'll want to change it to reflect the name and description of your own project.
 
