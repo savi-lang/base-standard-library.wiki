@@ -14,18 +14,17 @@ Part of that is the reason why you're reading this guide in a GitHub Wiki page r
 
 To create a new repository using this repository as its base:
 - click the **"+"** icon in the upper-right corner of the GitHub UI
-- in the drop-down menu, select **Import Repository**
-- in the **old repository** text field, paste `https://github.com/savi-lang/base-standard-library`
-- configure the name, owner, and public/private setting in the **new repository details** section
+- in the drop-down menu, select **"Import Repository"**
+- in the **"old repository"** text field, paste `https://github.com/savi-lang/base-standard-library`
+- configure the name, owner, and public/private setting as desired in the **new repository details** section
 
-Note that you likely do **NOT** want to use the GitHub **Fork** button to "fork" this repository, because forked repositories are crippled in GitHub, being considered to be largely identical to their upstream rather than being treated as independent projects that share a bit of common git history with their upstream, as is the case with the intended usage of this repository.
+Note that you likely do **NOT** want to use the GitHub **"Fork"** button to "fork" this repository, because forked repositories are crippled in GitHub, being considered to be largely identical to their upstream rather than being treated as independent projects that share a bit of common git history with their upstream, as is the case with the intended usage of this repository.
 
 Note also that this setup process does **NOT** use a GitHub "template repository", because that mechanism is intended for a one-time copy of files, rather than an ongoing upstream relationship that can pull in new changes over time.
 
-
-TODO: Include instructions for "importing" the repository in GitHub to create a new repository using this one as the base.
-
 # File Changes
+
+The next step is to clone your new repository locally, so you can make a few file changes in git and commit them.
 
 ## Change `LICENSE.md`
 
