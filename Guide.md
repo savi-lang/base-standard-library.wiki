@@ -52,4 +52,16 @@ You'll want to change it to reflect the name and description of your own project
 
 # Secrets Setup
 
-TODO: Include instructions for adding secrets used by GitHub Actions.
+In order for the common CI workflows to work properly, you'll need to set up a variety of secrets that they can use.
+
+If your repository is in an organization, you can share the same secrets across many repositories without setting them up each time by setting them up as Organization Secrets. Otherwise, you'll need to set them up as Repository Secrets. There currently is no feature for setting up User Secrets akin to Organization Secrets, which is one reason you may want to consider creating [an Organization like this one](https://github.com/jemc-savi) to host your libraries if you want to manage many of them.
+
+## Create `BOT_GITHUB_TOKEN`
+
+[Create a Personal Access Token](https://github.com/settings/tokens) that includes at least the following scopes/permissions:
+- `repo`
+- `workflow`
+
+Unfortunately, the `GITHUB_TOKEN` that comes automatically equipped inside GitHub Actions workflows does not have some of the scopes we need (e.g. the `workflow` scope), so we need to create a personal token and save it as a distinct secret named `BOT_GITHUB_TOKEN`.
+
+If your repository/organization is maintained by multiple contributors rather than just yourself, you should strongly consider creating [a bot user account like this one](https://github.com/savi-lang-bot) instead of using a personal access token tied to your single user. Unfortunately, there is no Organization-level equivalent of a Personal Access Token.
