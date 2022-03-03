@@ -65,3 +65,11 @@ If your repository is in an organization, you can share the same secrets across 
 Unfortunately, the `GITHUB_TOKEN` that comes automatically equipped inside GitHub Actions workflows does not have some of the scopes we need (e.g. the `workflow` scope), so we need to create a personal token and save it as a distinct secret named `BOT_GITHUB_TOKEN`.
 
 If your repository/organization is maintained by multiple contributors rather than just yourself, you should strongly consider creating [a bot user account like this one](https://github.com/savi-lang-bot) instead of using a personal access token tied to your single user. Unfortunately, there is no Organization-level equivalent of a Personal Access Token.
+
+## Create `BOT_ZULIP_API_KEY` and `BOT_ZULIP_EMAIL`
+
+[Create a Bot in your Personal Settings in Zulip](https://savi.zulipchat.com/#settings/your-bots) of type **"Generic bot"**. Assign it a **"Full name"** like `alice-bot` and **"Bot email"** like `alice-bot@savi.zulipchat.com` (note that you are creating a new email address for the bot, not referring to an email address that is expected to already exist).
+
+After the bot is created, note its **"API KEY"** and **"BOT EMAIL"** in the **"Active Bots"** view.
+
+Save them as secrets named `BOT_ZULIP_API_KEY` and `BOT_ZULIP_EMAIL`, respectively.
