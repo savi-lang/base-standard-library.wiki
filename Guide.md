@@ -37,6 +37,7 @@ You'll also need to explicitly enable GitHub Actions (they seem to be off by def
 - Click the **"Settings"** tab of the main repository view.
 - Click **"Actions"** then **"General"** in the left sidebar of the Settings view.
 - In the **"Actions permissions"** section, click **"Allow all actions"**.
+- Then click **"Save"** to finalize the "Actions permissions" settings section.
 
 # File Changes
 
