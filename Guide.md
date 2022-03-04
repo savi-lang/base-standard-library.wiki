@@ -22,7 +22,7 @@ Note that you likely do **NOT** want to use the GitHub **"Fork"** button to "for
 
 Note also that this setup process does **NOT** use a GitHub "template repository", because that mechanism is intended for a one-time copy of files, rather than an ongoing upstream relationship that can pull in new changes over time.
 
-# Repository Description and Topics
+# Repository Description, Topics, and Settings
 
 Once you have imported the base repository, you'll likely want to add some metadata in GitHub that can help users find and understand your library.
 
@@ -31,6 +31,12 @@ Once you have imported the base repository, you'll likely want to add some metad
 - In the **"Topics"** list, add the topics `savi` and `library` and any others that are appropriate (based on what your library does, what protocol it implements, etc).
   - The two topics `savi` and `library` will help Savi users more easily find your library, both in the GitHub UI, and in Savi-specific library discovery tools.
 - In the **"Include in home page"** section, you'll likely want to disable **Packages** and **Environments**, leaving only **Releases** (which will correspond to library package versions).
+
+You'll also need to explicitly enable GitHub Actions (they seem to be off by default for imported repositories).
+
+- Click the **"Settings"** tab of the main repository view.
+- Click **"Actions"** then **"General"** in the left sidebar of the Settings view.
+- In the **"Actions permissions"** section, click **"Allow all actions"**.
 
 # File Changes
 
